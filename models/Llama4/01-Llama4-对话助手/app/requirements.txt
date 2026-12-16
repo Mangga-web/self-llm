@@ -1,5 +1,5 @@
-torch==2.6.0
-transformers==4.51.0
-accelerate==1.6.0
+torch==2.13.0
+transformers==5.10.1
+accelerate==1.15.0
 compressed-tensors==0.9.3
-flask==3.1.0
+flask==3.1.3
